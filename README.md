@@ -1,62 +1,20 @@
-## 👋 Hi there, I’m Hitakshi Arora!
+<a href="https://hitakshi.space">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img alt="Hitakshi Arora" src="assets/header-light.svg" width="100%">
+  </picture>
+</a>
 
-🎓 **Computer Science (Data Science) Undergraduate**  
-📱💻 **Full-Stack & Android App Developer**
+I build AI agents. Right now that's production voice agents for US financial-services clients at [Prodigal](https://www.prodigaltech.com) (YC S18), from Mumbai.
 
-I’m passionate about building scalable applications, working with data-driven systems, and learning by building real-world projects.
+### Things I've built
 
----
-
-### 🔧 When I code, I work with
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)
-![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=flat&logo=apachehadoop&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-
+- **[Peeblo](https://github.com/hitakshiA/peeblo)**: a crew of AI teammates in your team's Slack, sharing one AI budget. Self-hosted.
+- **[wikshi](https://github.com/hitakshiA/wikshi.xyz)**: gives your agent a voice. It finds someone, calls or emails them, and brings the answers back.
+- **[Manthan](https://github.com/hitakshiA/Manthan)**: settles chargebacks, refund requests and failed payments in minutes.
+- **[Havklo](https://github.com/hitakshiA/Havklo_sdk)**: a Rust SDK for Kraken's WebSocket APIs, with sub-microsecond order book updates.
+- **[id3a](https://github.com/hitakshiA/id3a)**: type one sentence, get a 60-second pitch video.
 
 ---
 
-### 🎓 Education
-**B.Tech in Computer Science & Engineering (Data Science)**  
-SRM Institute of Science and Technology  
-📊 **CGPA:** 9.15
-
----
-
-### 💼 Experience
-**Data Engineering Intern — National Informatics Centre (NIC)**  
-*Jun 2025 – Aug 2025*
-
-- Built high-throughput ETL pipelines processing **40–50 GB/day**, scaled to **4 TB/day**
-- Improved pipeline reliability with automated recovery and load balancing (**35% less downtime**)
-- Optimized workflows to reduce processing time by **45%**
-
----
-
-### 🚀 Featured Projects
-🔹 **AASO – Automated Application Security Optimizer**  
-VS Code extension for detecting vulnerabilities with AI-assisted remediation  
-👉 https://github.com/hitakshiA/AASO_Extension
-
-🔹 **BigBuddy**  
-Full-stack Android application connecting users with mentors and counselors  
-👉 https://github.com/hitakshiA/BIGBUDDY
-
----
-
-### 🏆 Achievements
-🏅 **DomainFi Challenge Winner (2025)**  
-📄 Research contribution on privacy preservation in cloud computing  
-🚀 Finalist — SBI Life Hack-AI-Thon 2024 (Top 16 / 7500+ teams)
-
----
-
-✨ I use GitHub to learn in public, build meaningful projects, and grow as a full-stack and Android developer.
+[hitakshi.space](https://hitakshi.space) · [LinkedIn](https://www.linkedin.com/in/hitakshiaroraa/) · [X](https://x.com/hitakshi_exe)
