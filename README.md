@@ -10,8 +10,8 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-oss-dark.svg"><img alt="Open source at Mozilla AI" src="assets/h-oss-light.svg" width="100%"></picture>
 
 <p align="center">
-<a href="https://github.com/mozilla-ai/otari/pulls?q=is%3Apr+author%3AhitakshiA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/otari-dark.svg"><img alt="otari: Mozilla AI&#x27;s LLM gateway. I made its billing exact and its guardrails fail closed." src="assets/otari-light.svg" width="49%"></picture></a>
-<a href="https://github.com/mozilla-ai/any-llm/pulls?q=is%3Apr+author%3AhitakshiA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/any-llm-dark.svg"><img alt="any-llm: One SDK for every model provider. I made its streaming stop reasons trustworthy." src="assets/any-llm-light.svg" width="49%"></picture></a>
+<a href="https://github.com/mozilla-ai/otari/pulls?q=is%3Apr+author%3AhitakshiA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/otari-dark.svg"><img alt="otari: A self-hosted AI gateway: one endpoint for every model, with budgets and usage tracking." src="assets/otari-light.svg" width="49%"></picture></a>
+<a href="https://github.com/mozilla-ai/any-llm/pulls?q=is%3Apr+author%3AhitakshiA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/any-llm-dark.svg"><img alt="any-llm: Talk to any LLM provider through one interface, from OpenAI to Ollama." src="assets/any-llm-light.svg" width="49%"></picture></a>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-built-dark.svg"><img alt="Things I've built" src="assets/h-built-light.svg" width="100%"></picture>
