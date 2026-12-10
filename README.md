@@ -7,7 +7,7 @@
 
 <p align="center">I build AI agents. Right now that's production voice agents for US financial-services clients at <a href="https://www.prodigaltech.com">Prodigal</a> (YC S18), from Mumbai.</p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-oss-dark.svg"><img alt="Open source" src="assets/h-oss-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-oss-dark.svg"><img alt="Contributing to" src="assets/h-oss-light.svg" width="100%"></picture>
 
 <p align="center">
 <a href="https://github.com/mozilla-ai/otari/pulls?q=is%3Apr+author%3AhitakshiA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/otari-dark.svg"><img alt="otari: A self-hosted AI gateway: one endpoint for every model, with budgets and usage tracking." src="assets/otari-light.svg" width="49%"></picture></a>
